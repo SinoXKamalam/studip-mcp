@@ -1,0 +1,12 @@
+{
+  "name": "studip-mcp",
+  "owner": { "name": "SinoXKamalam" },
+  "description": "Stud.IP integration for Claude Code",
+  "plugins": [
+    {
+      "name": "studip",
+      "source": "./",
+      "description": "Read-only Stud.IP access: courses, files, new-file detection and announcements"
+    }
+  ]
+}

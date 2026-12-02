@@ -1,0 +1,14 @@
+{
+  "name": "studip",
+  "version": "0.1.0",
+  "description": "Read-only Stud.IP access: courses, files, new-file detection and announcements",
+  "author": { "name": "SinoXKamalam" },
+  "repository": "https://github.com/SinoXKamalam/studip-mcp",
+  "license": "MIT",
+  "mcpServers": {
+    "studip": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/SinoXKamalam/studip-mcp", "studip-mcp"]
+    }
+  }
+}
